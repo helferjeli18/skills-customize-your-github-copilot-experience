@@ -77,6 +77,20 @@
           "type": "txt"
         }
       ]
+    },
+    {
+      "id": "persistent-data-with-json",
+      "title": "Persistent Data with JSON",
+      "description": "Build a task tracker that stores and loads persistent data using JSON files in Python",
+      "path": "assignments/persistent-data-with-json",
+      "dueDate": "2026-12-07",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter_code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
